@@ -23,4 +23,4 @@ Wallet Crew, and it does not give access to the platform: the MCP servers requir
 
 ## Support
 
-[support.thewalletcrew.io](https://support.thewalletcrew.io) or support@thewalletcrew.com.
+[support.thewalletcrew.io](https://support.thewalletcrew.io).

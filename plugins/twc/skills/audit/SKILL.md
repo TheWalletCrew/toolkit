@@ -44,8 +44,8 @@ Answer with: tenant, environment, date; a count per status; **READY** when nothi
 **NOT READY**; the `FAILED` and `WARNING` rules with the value found next to the value expected and the
 fix. A check that cannot run is `BLOCKED` with the error. Personal data (emails) only where needed.
 
-Then write the **HTML report**: copy `report.html` from this skill's folder, set its `REPORT` constant to
-the merged results as JSON with every `<` written as `\u003c` (a name or finding containing `</script>` would otherwise close the script) (answers from step 5 go into `results`, manual rules included; `manual` keeps only what is still unanswered) (the schema is in the comment at the top of the file: the workers' `results`,
+Then write the **HTML report**: copy the HTML in the code block of `report-template.md` (this skill's folder), set its `REPORT` constant to
+the merged results as JSON with every `<` written as `\u003c` (a name or finding containing `</script>` would otherwise close the script) (answers from step 5 go into `results`, manual rules included; `manual` keeps only what is still unanswered) (the schema is in the comment at the top of the template: the workers' `results`,
 `questions` and `manual`, plus the tenant summary), and save it as `twc-reports/{tenant}-{date}.html`.
 Several tenants audited together make one comparison report, `twc-reports/audit-{date}.html`. Tell the
 user where it is. The file is self-contained; do not publish it anywhere unless asked.

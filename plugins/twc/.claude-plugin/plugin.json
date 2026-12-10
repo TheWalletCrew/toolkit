@@ -10,7 +10,8 @@
   "homepage": "https://docs.thewalletcrew.io",
   "repository": "https://github.com/TheWalletCrew/toolkit",
   "license": "MIT",
-  "icon": "./assets/icon.png",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.thewalletcrew.io/en/legales/politique-de-confidentialite",
   "keywords": [
     "thewalletcrew",
     "wallet",

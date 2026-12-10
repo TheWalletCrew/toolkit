@@ -1,3 +1,9 @@
+# Audit report template
+
+The HTML below is the template of the audit report. The `audit` skill copies it into the report file and
+sets the `REPORT` constant; the schema is in the comment at the top.
+
+~~~~html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -128,3 +134,5 @@ if(qs.length){$("qh").hidden=false;$("questions").innerHTML='<ul class="q">'+qs.
 </script>
 </body>
 </html>
+
+~~~~

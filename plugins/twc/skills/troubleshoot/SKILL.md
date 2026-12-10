@@ -48,7 +48,7 @@ release): read the Requests and Logs of the first occurrence.
 - Group the same error across sources (a failing script shows in Logs, Requests and automations).
 - Trace one occurrence end to end:
   `Logs | where Timestamp > ago(7d) | where OperationId == operationId | order by Timestamp asc`
-  (pass `operationId` as a query parameter).
+  (supply `operationId` as a query parameter).
 - New or recurring: compare with the 7 days before.
 - Adapt column names to `twc_insights_schema_get`; never guess a column.
 
