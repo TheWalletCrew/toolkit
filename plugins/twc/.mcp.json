@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "twc-mcp-prod": {
+      "type": "http",
+      "url": "https://api.thewalletcrew.io/api/mcp"
+    },
+    "twc-mcp-qa": {
+      "type": "http",
+      "url": "https://api-qa.thewalletcrew.io/api/mcp"
+    },
+    "twc-doc": {
+      "type": "http",
+      "url": "https://docs.thewalletcrew.io/~gitbook/mcp"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "thewalletcrew",
+  "owner": {
+    "name": "The Wallet Crew",
+    "email": "contact@thewalletcrew.com"
+  },
+  "metadata": {
+    "description": "Tools from The Wallet Crew: skills and MCP servers to work with your tenant."
+  },
+  "plugins": [
+    {
+      "name": "twc",
+      "source": "./plugins/twc",
+      "description": "Work on your Wallet Crew tenant from your AI assistant: check its configuration, audit access, review translations, scripts and automations, investigate errors and failed imports, and fix pass templates. Requires a Wallet Crew account with access to the tenant."
+    }
+  ]
+}
