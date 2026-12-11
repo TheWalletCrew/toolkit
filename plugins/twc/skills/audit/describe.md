@@ -19,7 +19,7 @@ JavaScript sees the C# method names unchanged: `Describe`, `Fill`, `MapFromShopi
 ## Write Describe()
 
 `Describe()` declares what the script writes, so the admin lists the variables before any
-pass holds them, the variable picker offers them, and the template warnings disappear.
+pass is issued, the variable picker offers them, and the template warnings disappear.
 
 ### Custom mapping of an extension
 
