@@ -11,9 +11,11 @@ same `group` run in one worker so shared files are downloaded once; groups run i
 ## 1. Scope
 
 Settle three things, asking only for what is missing: the **environment** (`prod` or `qa`;
-default `qa` and say so; `staging` and `test` mean `qa`), the **tenant** (its id comes from
+`staging` and `test` mean `qa`), the **tenant** (its id comes from
 `twc_tenants_list` of that environment, never from a name), and the **rulesets** (all, or a list).
-Use that environment's server (`twc-mcp-qa` or `twc-mcp-prod`) only, and name it in every answer.
+The plugin provides the `twc-mcp-prod` server. The `twc-mcp-qa` server is optional and added by the
+user (see the README): default to `qa` and say so when it is connected, otherwise work on `prod`,
+read-only, and say so. Use that environment's server only, and name it in every answer.
 
 ## 2. Common data: one parallel batch
 

@@ -7,8 +7,8 @@ description: Find out why something went wrong on a Wallet Crew tenant — it st
 
 Start from the symptom, end at a cause and a fix. For a checklist of known problems, use `audit`.
 
-Use the environment the user names (`prod` for a live problem; otherwise `qa`, and say so) and its
-server only. A tenant id comes only from `twc_tenants_list` of that environment, never from a name.
+Use the environment the user names (`prod` for a live problem; otherwise `qa` when the optional
+`twc-mcp-qa` server is connected, else `prod`, and say so) and its server only. A tenant id comes only from `twc_tenants_list` of that environment, never from a name.
 
 ## 1. Pick the path
 

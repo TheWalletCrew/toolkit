@@ -8,7 +8,7 @@ Documentation: [docs.thewalletcrew.io](https://docs.thewalletcrew.io)
 
 1. **Your account:** a Wallet Crew contract, a tenant, and a login to the admin console.
 2. **Connect:** install the plugin and sign in once (OAuth) on the first MCP call.
-3. **Ask your assistant:** a skill reads the tenant (qa by default) and reports findings.
+3. **Ask your assistant:** a skill reads the tenant and reports findings. It works on production, read-only, unless you add the optional qa server.
 4. **Apply fixes:** pass types are previewed, then applied after your confirmation. Other files are applied in the console, qa first.
 
 ## Before you start
@@ -22,8 +22,8 @@ talks to a live tenant through the Wallet Crew MCP servers, so you need:
 Without them the MCP servers refuse to authenticate and the tenant skills have nothing to work on.
 
 - **First connection:** the first call to a `twc-mcp-*` server opens a sign-in (OAuth). In Claude, `/mcp` shows the status.
-- **Access:** the tenants and environments you can reach (qa, production) follow your account.
-- **Writes:** a write only runs when the tenant allows MCP writes and you have enabled them in the console for a limited time. Every write shows a preview and needs your confirmation. Skills default to qa and to read-only.
+- **Access:** the tenants and environments you can reach follow your account.
+- **Writes:** a write only runs when the tenant allows MCP writes and you have enabled them in the console for a limited time. Every write shows a preview and needs your confirmation. Skills are read-only by default.
 - **Who for:** customers and the support team working on a tenant.
 - **Access or onboarding help:** contact your Wallet Crew account manager or support.
 
@@ -32,7 +32,7 @@ Without them the MCP servers refuse to authenticate and the tenant skills have n
 After installing (below), ask for example:
 
 - "Audit tenant X before go-live."
-- "Check the translations of tenant X on qa."
+- "Check the translations of tenant X."
 - "Who has access to tenant X?"
 - "What failed last week on tenant X?"
 
@@ -43,11 +43,22 @@ After installing (below), ask for example:
 | skill `audit`               | Audits a tenant against the rulesets, helps fix the findings, adds a rule after an incident |
 | skill `troubleshoot`        | Finds why something went wrong: errors, history, telemetry   |
 | MCP `twc-mcp-prod`          | Production: `https://api.thewalletcrew.io/api/mcp`            |
-| MCP `twc-mcp-qa`            | Pre-production: `https://api-qa.thewalletcrew.io/api/mcp`     |
 | MCP `twc-doc`               | Documentation search: https://docs.thewalletcrew.io/~gitbook/mcp |
 
 Each skill is a `skills/<name>/SKILL.md` file with a `name` and a `description` in its
 frontmatter, and plain Markdown instructions. Nothing in them depends on one assistant.
+
+## Work on qa (optional)
+
+The plugin connects to production. If your tenant also lives on the qa environment, add the qa
+server yourself; the skills then default to it:
+
+```
+claude mcp add --transport http twc-mcp-qa https://api-qa.thewalletcrew.io/api/mcp
+```
+
+It receives and returns the same data as the production server, for qa. It is not part of the
+plugin, so installing the plugin never contacts it.
 
 ## Install
 
@@ -99,13 +110,12 @@ admin console, on qa first.
 ## Data and privacy
 
 The plugin contains instructions and server addresses only. It runs no code on your machine, has no
-scripts or hooks, and stores nothing itself. Everything it does goes through three remote servers,
+scripts or hooks, and stores nothing itself. Everything it does goes through two remote servers,
 over HTTPS:
 
 | Server | Receives | Returns |
 | --- | --- | --- |
 | `twc-mcp-prod` (`api.thewalletcrew.io/api/mcp`) | The tenant id and the parameters of each tool call, with your Wallet Crew sign-in | Data of the tenant you chose, in production: configuration files and their history, pass types, themes, benefit templates, automations and their runs, users, roles and API key names, SFTP import logs and file rows, telemetry |
-| `twc-mcp-qa` (`api-qa.thewalletcrew.io/api/mcp`) | The same, for the pre-production environment | The same, for qa |
 | `twc-doc` (docs.thewalletcrew.io/~gitbook/mcp) | A search text or a page path | Public documentation pages; no tenant data and no sign-in |
 
 - **What your assistant sees:** what the tools return becomes part of your conversation, so it is

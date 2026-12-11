@@ -4,6 +4,7 @@
 
 - The plugin homepage is now the main website; the README links to the public documentation.
 - The audit guide and the pass-type ruleset say that declared script fields appear in the admin before a pass is issued.
+- The qa MCP server is no longer bundled. The skills work on production, read-only, until you add it with the command in the README.
 
 ## 1.0.1
 
