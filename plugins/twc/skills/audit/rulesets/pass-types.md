@@ -11,7 +11,7 @@ calls: twc_pass_types_list, twc_pass_types_get, twc_config_test
 > Verifies that each pass template reads only variables its data providers declare, that the providers are declared and used, and that the template has usable preview data. A "template" is a pass type, `server/passes/<name>.yml`, read with `twc_pass_types_get` (configuration, `dataProviders`, `previewData`, and `data`: the variables the providers declare).
 
 Reads are the Liquid variable paths in every string of the template (Apple and Google sections, locales it references): `{{ path | filter }}`, `{% if path %}`, `{% for x in path %}`. Leave out what the renderer supplies (`tenant`, `now`, `culture`…) and what the template defines itself (loop variables, `assign`, `capture`). Declared variables are the paths in `data`, plus identifiers as `id.<key>`. The admin computes its preview warnings in the browser and no tool returns them, so rebuild them this way.
- th
+
 ## Rules
 
 | ID | Name | Description | How to verify | Type |

@@ -1,6 +1,6 @@
 {
   "name": "twc",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Work on your Wallet Crew tenant from your AI assistant: check its configuration, audit access, review translations, scripts and automations, investigate errors and failed imports, and fix pass templates, through the Wallet Crew MCP servers. Requires a Wallet Crew account with access to the tenant.",
   "author": {
     "name": "The Wallet Crew",

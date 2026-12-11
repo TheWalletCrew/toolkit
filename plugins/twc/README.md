@@ -2,7 +2,14 @@
 
 Skills and MCP servers from The Wallet Crew for working on a tenant.
 
-![How the plugin works](assets/how-it-works.svg)
+Documentation: [docs.thewalletcrew.io](https://docs.thewalletcrew.io)
+
+## How it works
+
+1. **Your account:** a Wallet Crew contract, a tenant, and a login to the admin console.
+2. **Connect:** install the plugin and sign in once (OAuth) on the first MCP call.
+3. **Ask your assistant:** a skill reads the tenant (qa by default) and reports findings.
+4. **Apply fixes:** pass types are previewed, then applied after your confirmation. Other files are applied in the console, qa first.
 
 ## Before you start
 
@@ -37,7 +44,7 @@ After installing (below), ask for example:
 | skill `troubleshoot`        | Finds why something went wrong: errors, history, telemetry   |
 | MCP `twc-mcp-prod`          | Production: `https://api.thewalletcrew.io/api/mcp`            |
 | MCP `twc-mcp-qa`            | Pre-production: `https://api-qa.thewalletcrew.io/api/mcp`     |
-| MCP `twc-doc`               | Documentation: `https://docs.thewalletcrew.io/~gitbook/mcp`  |
+| MCP `twc-doc`               | Documentation search: https://docs.thewalletcrew.io/~gitbook/mcp |
 
 Each skill is a `skills/<name>/SKILL.md` file with a `name` and a `description` in its
 frontmatter, and plain Markdown instructions. Nothing in them depends on one assistant.
@@ -99,7 +106,7 @@ over HTTPS:
 | --- | --- | --- |
 | `twc-mcp-prod` (`api.thewalletcrew.io/api/mcp`) | The tenant id and the parameters of each tool call, with your Wallet Crew sign-in | Data of the tenant you chose, in production: configuration files and their history, pass types, themes, benefit templates, automations and their runs, users, roles and API key names, SFTP import logs and file rows, telemetry |
 | `twc-mcp-qa` (`api-qa.thewalletcrew.io/api/mcp`) | The same, for the pre-production environment | The same, for qa |
-| `twc-doc` (`docs.thewalletcrew.io/~gitbook/mcp`) | A search text or a page path | Public documentation pages; no tenant data and no sign-in |
+| `twc-doc` (docs.thewalletcrew.io/~gitbook/mcp) | A search text or a page path | Public documentation pages; no tenant data and no sign-in |
 
 - **What your assistant sees:** what the tools return becomes part of your conversation, so it is
   processed by the assistant you use, under that provider's terms. That can include customer data

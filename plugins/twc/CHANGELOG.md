@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2
+
+- The plugin homepage is now the main website; the README links to the public documentation.
+- The audit guide and the pass-type ruleset say that declared script fields appear in the admin before a pass is issued.
+
 ## 1.0.1
 
 - The MCP servers are now reached on the API host (`api.thewalletcrew.io`, `api-qa.thewalletcrew.io`).
