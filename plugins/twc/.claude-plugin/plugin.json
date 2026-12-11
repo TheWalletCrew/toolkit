@@ -12,6 +12,7 @@
   "license": "MIT",
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://www.thewalletcrew.io/en/legales/politique-de-confidentialite",
+  "documentationUrl": "https://docs.thewalletcrew.io",
   "keywords": [
     "thewalletcrew",
     "the-wallet-crew",
