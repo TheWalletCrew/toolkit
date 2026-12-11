@@ -11,7 +11,7 @@ calls: twc_pass_types_list, twc_pass_types_get, twc_config_test
 > Verifies that each pass template reads only variables its data providers declare, that the providers are declared and used, and that the template has usable preview data. A "template" is a pass type, `server/passes/<name>.yml`, read with `twc_pass_types_get` (configuration, `dataProviders`, `previewData`, and `data`: the variables the providers declare).
 
 Reads are the Liquid variable paths in every string of the template (Apple and Google sections, locales it references): `{{ path | filter }}`, `{% if path %}`, `{% for x in path %}`. Leave out what the renderer supplies (`tenant`, `now`, `culture`…) and what the template defines itself (loop variables, `assign`, `capture`). Declared variables are the paths in `data`, plus identifiers as `id.<key>`. The admin computes its preview warnings in the browser and no tool returns them, so rebuild them this way.
-
+ th
 ## Rules
 
 | ID | Name | Description | How to verify | Type |
@@ -25,7 +25,7 @@ Reads are the Liquid variable paths in every string of the template (Apple and G
 | PT-7 | The barcode carries a per-holder value | A barcode identical on every pass, or built only from platform store data (`data.store.*`), identifies nobody. | Mark `FAILED` for a barcode with no Liquid variable or reading only `data.store.*`. A fixed prefix followed by a provider variable is a normal pattern: do not report it, and ask the human when unsure. | automated |
 | PT-8 | Templates have no validation error | Liquid and schema errors break the template. | Use the `twc_config_test` result: mark `FAILED` for each "Liquid syntax validation of passes values" or "Schema validation" error on a `server/passes/` file. | automated |
 | PT-9 | Preview data covers the template | `previewData` is the list of sample sets the editor renders the template with; nothing reaches a device. One `custom` set must hold a realistic value for every read, exactly one set is `isDefault: true`, and further sets cover the branches (empty or zero values, each tier or state a `{% if %}` distinguishes, a long value that tests truncation). A `custom` set holds invented values only; a real holder's data belongs in a `type: real` set with a `passId`. | Mark `WARNING` for a pass type with no `previewData`, no or several default sets, a read missing from the custom set, or what looks like a real holder's data in a `custom` set. | automated |
-| PT-10 | Providers describe their fields | `Describe()` declares what a script writes so the admin lists the variables before any pass holds them. Only `fields` is read for an extension's custom mapping; `namespace` and `identifiers` are ignored there. | Mark `WARNING` for a script provider or custom mapping without `Describe()`, and `FAILED` for one declaring a field its method never writes. See SCRIPT-15. | automated |
+| PT-10 | Providers describe their fields | `Describe()` declares what a script writes so the admin lists the variables before any pass is issued. Only `fields` is read for an extension's custom mapping; `namespace` and `identifiers` are ignored there. | Mark `WARNING` for a script provider or custom mapping without `Describe()`, and `FAILED` for one declaring a field its method never writes. See SCRIPT-15. | automated |
 
 ## Fixing
 
