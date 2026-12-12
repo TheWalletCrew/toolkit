@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.16
+
+- The guide is back to the published wording.
+
 ## 1.0.15
 
 - The guide is plain text.

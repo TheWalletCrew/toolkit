@@ -1,38 +1,6 @@
 # The Wallet Crew: Apple Wallet and Google Wallet passes
 
-Create, animate and distribute Apple Wallet and Google Wallet passes by talking to your AI assistant. Connected to your tenant on The Wallet Crew, it builds loyalty cards, gift cards, coupons, membership cards and event passes, keeps them alive on your customers' phones, and gets them into their wallets. The plugin is named twc.
-
-## What you can do
-
-### Create
-
-- Design pass templates and themes: colours, texts and images for both wallets
-- Define offers and rewards as benefit templates, with their codes and validity
-- Issue a pass and preview it as Apple Wallet and Google Wallet draw it
-
-### Animate
-
-- Update a pass live on every phone that holds it, with a notification
-- Grant a reward, switch to a new design or change a pass's data
-- Automate it: welcome messages, birthday offers, reminders, scheduled drops, follow-ups when a benefit is redeemed
-
-### Distribute
-
-- Run campaigns that give each recipient their own pass on first open, credited to the channel that sent it
-- Brand the pass pages where customers add their pass to their wallet
-
-### Measure and fix
-
-- Query activity, follow automation runs and file imports, see what changed in the configuration and when
-
-## Things you can ask
-
-- "Who has access to tenant X, and who has not logged in for a year?"
-- "Why did last night's SFTP import fail on tenant X?"
-- "What changed in the configuration of tenant X since Monday?"
-- "Show me the loyalty pass of tenant X as it appears in both wallets."
-- "Which automations of tenant X failed this week?"
-- "What errors did tenant X have last week, and when did they start?"
+Connects your AI assistant to your tenant on The Wallet Crew platform, for **Apple Wallet and Google Wallet passes**: loyalty cards, gift cards, event tickets, coupons and membership cards. The plugin is named `twc`.
 
 ## Who it is for
 
@@ -40,10 +8,10 @@ A **business tool for The Wallet Crew platform**, not a general-purpose plugin. 
 
 ## What it contains
 
-Two remote servers:
-
-- twc-mcp-prod: The production server of The Wallet Crew
-- twc-doc: Search in the public documentation
+| Item                  | Purpose                                                 |
+| --------------------- | ------------------------------------------------------- |
+| server `twc-mcp-prod` | The production server of The Wallet Crew                |
+| server `twc-doc`      | Search in the public documentation                      |
 
 ## Data and privacy
 
