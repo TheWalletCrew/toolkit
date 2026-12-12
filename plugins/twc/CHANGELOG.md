@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.18
+
+- A first skill: an overview of a tenant, read-only.
+
 ## 1.0.17
 
 - A shorter listing description that fits the listing page, and contact details for documentation and support.
