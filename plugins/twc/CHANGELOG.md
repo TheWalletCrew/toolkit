@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.15
+
+- The guide is plain text.
+
 ## 1.0.14
 
 - The guide is reworded to follow the listing description.

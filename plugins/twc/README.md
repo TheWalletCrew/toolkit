@@ -1,6 +1,6 @@
 # The Wallet Crew: Apple Wallet and Google Wallet passes
 
-Create, animate and distribute Apple Wallet and Google Wallet passes by talking to your AI assistant. Connected to your tenant on The Wallet Crew, it builds loyalty cards, gift cards, coupons, membership cards and event passes, keeps them alive on your customers' phones, and gets them into their wallets. The plugin is named `twc`.
+Create, animate and distribute Apple Wallet and Google Wallet passes by talking to your AI assistant. Connected to your tenant on The Wallet Crew, it builds loyalty cards, gift cards, coupons, membership cards and event passes, keeps them alive on your customers' phones, and gets them into their wallets. The plugin is named twc.
 
 ## What you can do
 
@@ -40,10 +40,10 @@ A **business tool for The Wallet Crew platform**, not a general-purpose plugin. 
 
 ## What it contains
 
-| Item                  | Purpose                                                 |
-| --------------------- | ------------------------------------------------------- |
-| server `twc-mcp-prod` | The production server of The Wallet Crew                |
-| server `twc-doc`      | Search in the public documentation                      |
+Two remote servers:
+
+- twc-mcp-prod: The production server of The Wallet Crew
+- twc-doc: Search in the public documentation
 
 ## Data and privacy
 

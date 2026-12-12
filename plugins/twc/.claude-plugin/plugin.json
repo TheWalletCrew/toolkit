@@ -1,7 +1,7 @@
 {
   "name": "twc",
   "displayName": "The Wallet Crew: Apple & Google Wallet passes",
-  "version": "1.0.14",
+  "version": "1.0.15",
   "description": "Create, animate and distribute Apple Wallet and Google Wallet passes by talking to your AI assistant. Connected to your tenant on The Wallet Crew, it builds loyalty cards, gift cards, coupons, membership cards and event passes, keeps them alive on your customers' phones, and gets them into their wallets.\n\nCreate\n• Design pass templates and themes: colours, texts and images for both wallets\n• Define offers and rewards as benefit templates, with their codes and validity\n• Issue a pass and preview it as Apple Wallet and Google Wallet draw it\n\nAnimate\n• Update a pass live on every phone that holds it, with a notification\n• Grant a reward, switch to a new design or change a pass's data\n• Automate it: welcome messages, birthday offers, reminders, scheduled drops, follow-ups when a benefit is redeemed\n\nDistribute\n• Run campaigns that give each recipient their own pass on first open, credited to the channel that sent it\n• Brand the pass pages where customers add their pass to their wallet\n\nMeasure and fix\n• Query activity, follow automation runs and file imports, see what changed in the configuration and when\n\nFor brands, retailers and agencies running wallet programs on The Wallet Crew. A Wallet Crew account with access to your tenant is required; the documentation server is open to everyone.\n\nPrivacy and control: every change is previewed and runs only after you confirm it, on tenants that allow changes from the assistant. API key values are never returned.",
   "author": {
     "name": "The Wallet Crew",
