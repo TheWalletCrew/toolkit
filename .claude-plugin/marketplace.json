@@ -11,6 +11,21 @@
     {
       "name": "twc",
       "source": "./plugins/twc",
+      "category": "development",
+      "tags": [
+        "apple-wallet",
+        "google-wallet",
+        "wallet-pass",
+        "passkit",
+        "pkpass",
+        "digital-wallet",
+        "loyalty-card",
+        "gift-card",
+        "event-ticket",
+        "coupon",
+        "membership-card",
+        "mcp"
+      ],
       "description": "Work on your Wallet Crew tenant from your AI assistant: check its configuration, audit access, review translations, scripts and automations, investigate errors and failed imports, and fix pass templates. Requires a Wallet Crew account with access to the tenant."
     }
   ]

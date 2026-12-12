@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+- The listing icon moves to the plugin root (`icon.png`, referenced as `./icon.png`), and the manifest adds a display name, a support link, and the `passkit` and `pkpass` keywords. The marketplace entry gets a category and search tags.
+
 ## 1.0.2
 
 - The plugin homepage is now the main website; the README links to the public documentation.
