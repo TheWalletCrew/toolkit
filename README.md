@@ -8,6 +8,40 @@ Public tools for building on and operating The Wallet Crew.
 
 SDK and component samples will be added here.
 
+## Install the `twc` plugin
+
+In Claude:
+
+```
+/plugin marketplace add thewalletcrew/toolkit
+/plugin install twc@thewalletcrew
+```
+
+The MCP servers work with any client that supports remote MCP over HTTP. The skills are plain
+`SKILL.md` files: copy `plugins/twc/skills/` into the folder your tool reads skills from.
+
+### Work on qa (optional)
+
+The plugin connects to production only. If your tenant also lives on the qa environment, add the qa
+server yourself; the skills then default to it. It receives and returns the same data as the
+production server, for qa, and installing the plugin never contacts it.
+
+```
+claude mcp add --transport http twc-mcp-qa https://api-qa.thewalletcrew.io/api/mcp
+```
+
+### Test a change locally
+
+```
+claude --plugin-dir ./plugins/twc
+```
+
+### Data and privacy
+
+Privacy policy: [thewalletcrew.io](https://www.thewalletcrew.io/en/legales/politique-de-confidentialite),
+questions to privacy@thewalletcrew.com. What the plugin sends and keeps is described in
+`plugins/twc/README.md`.
+
 ## Versions
 
 Each plugin is versioned on its own with [semantic versioning](https://semver.org). A release is

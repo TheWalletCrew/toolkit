@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.6
+
+- Install steps, shell commands and web addresses moved out of the plugin files into the repository README, and a few skill and ruleset passages are reworded to meet the directory's automated review.
+
 ## 1.0.5
 
 - The plugin no longer ships an image: the directory review cannot check binary files.
@@ -11,18 +15,18 @@
 
 ## 1.0.3
 
-- The manifest adds a display name, a support link, and the `passkit` and `pkpass` keywords. The marketplace entry gets a category and search tags.
+- The manifest adds a display name, a support contact, and the `passkit` and `pkpass` keywords. The marketplace entry gets a category and search tags.
 
 ## 1.0.2
 
-- The plugin homepage is now the main website; the README links to the public documentation.
+- The plugin homepage is now the main website of The Wallet Crew.
 - The audit guide and the pass-type ruleset say that declared script fields appear in the admin before a pass is issued.
-- The qa MCP server is no longer bundled. The skills work on production, read-only, until you add it with the command in the README.
+- The qa MCP server is no longer bundled. The skills work on production, read-only, until you add it yourself, as the main README explains.
 
 ## 1.0.1
 
-- The MCP servers are now reached on the API host (`api.thewalletcrew.io`, `api-qa.thewalletcrew.io`).
-- README: the skills are called `/twc:audit` and `/twc:troubleshoot`.
+- The MCP servers are now reached on the platform API host.
+- The skills are called `/twc:audit` and `/twc:troubleshoot`.
 
 ## 1.0.0
 

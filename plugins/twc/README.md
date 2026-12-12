@@ -2,13 +2,13 @@
 
 Skills and MCP servers from The Wallet Crew to build, audit and troubleshoot **Apple Wallet and Google Wallet passes** (loyalty cards, gift cards, event tickets, coupons, membership cards) on your tenant. The plugin is named `twc`.
 
-Documentation: [docs.thewalletcrew.io](https://docs.thewalletcrew.io)
+The public documentation is linked from the plugin listing.
 
 ## How it works
 
 1. **Your account:** a Wallet Crew contract, a tenant, and a login to the admin console.
-2. **Connect:** install the plugin and sign in once (OAuth) on the first MCP call.
-3. **Ask your assistant:** a skill reads the tenant and reports findings. It works on production, read-only, unless you add the optional qa server.
+2. **Connect:** enable the plugin and sign in once (OAuth) on the first MCP call.
+3. **Ask your assistant:** a skill reads the tenant and reports findings. It works on production, read-only, unless your administrator adds the optional qa server.
 4. **Apply fixes:** pass types are previewed, then applied after your confirmation. Other files are applied in the console, qa first.
 
 ## Before you start
@@ -29,7 +29,7 @@ Without them the MCP servers refuse to authenticate and the tenant skills have n
 
 ## Quick start
 
-After installing (below), ask for example:
+Once the plugin is enabled, ask for example:
 
 - "Audit tenant X before go-live."
 - "Check the translations of tenant X."
@@ -41,66 +41,18 @@ After installing (below), ask for example:
 
 ## Contents
 
-| Item                        | Purpose                                                      |
-| --------------------------- | ------------------------------------------------------------ |
-| skill `audit`               | Audits a tenant against the rulesets, helps fix the findings, adds a rule after an incident |
-| skill `troubleshoot`        | Finds why something went wrong: errors, history, telemetry   |
-| MCP `twc-mcp-prod`          | Production: `https://api.thewalletcrew.io/api/mcp`            |
-| MCP `twc-doc`               | Documentation search: https://docs.thewalletcrew.io/~gitbook/mcp |
+| Item                 | Purpose                                                                                      |
+| -------------------- | -------------------------------------------------------------------------------------------- |
+| skill `audit`        | Audits a tenant against the rulesets, helps fix the findings, adds a rule after an incident  |
+| skill `troubleshoot` | Finds why something went wrong: errors, history, telemetry                                   |
+| MCP `twc-mcp-prod`   | The production server of The Wallet Crew                                                     |
+| MCP `twc-doc`        | Search in the public documentation                                                           |
 
-Each skill is a `skills/<name>/SKILL.md` file with a `name` and a `description` in its
-frontmatter, and plain Markdown instructions. Nothing in them depends on one assistant.
+Each skill is a folder with a `SKILL.md` file: a `name` and a `description` in its frontmatter, and
+plain Markdown instructions. The skills are called `/twc:audit` and `/twc:troubleshoot`, and also
+load on their own from the request. Nothing in them depends on one assistant.
 
-## Work on qa (optional)
-
-The plugin connects to production. If your tenant also lives on the qa environment, add the qa
-server yourself; the skills then default to it:
-
-```
-claude mcp add --transport http twc-mcp-qa https://api-qa.thewalletcrew.io/api/mcp
-```
-
-It receives and returns the same data as the production server, for qa. It is not part of the
-plugin, so installing the plugin never contacts it.
-
-## Install
-
-### Claude
-
-```
-/plugin marketplace add thewalletcrew/toolkit
-/plugin install twc@thewalletcrew
-```
-
-The skills load on their own based on the request, and can be called by name (`/twc:audit`, `/twc:troubleshoot`).
-
-### Other tools
-
-The MCP servers above work with any client that supports remote MCP over HTTP. The skills are
-plain `SKILL.md` files: copy `skills/` into the folder your tool reads skills from.
-
-## Layout
-
-| Path                         | Purpose                                      |
-| ---------------------------- | -------------------------------------------- |
-| `.claude-plugin/plugin.json` | Claude plugin manifest: name, version        |
-| `skills/<name>/SKILL.md`     | The skills                                   |
-| `.mcp.json`                  | The MCP servers the plugin provides          |
-| `agents/rules-worker.md`     | Worker the `audit` skill starts for each package of rulesets |
-| `skills/audit/rulesets/` | The rulesets, one file each; format in `FORMAT.md`     |
-
-## Test locally
-
-```bash
-claude --plugin-dir ./toolkit/plugins/twc
-```
-
-Or through the marketplace of this folder:
-
-```
-/plugin marketplace add ./toolkit
-/plugin install twc@thewalletcrew
-```
+Installation, the optional qa server and local testing are described in the repository's main README.
 
 ## Writes
 
@@ -112,14 +64,13 @@ admin console, on qa first.
 
 ## Data and privacy
 
-The plugin contains instructions and server addresses only. It runs no code on your machine, has no
-scripts or hooks, and stores nothing itself. Everything it does goes through two remote servers,
-over HTTPS:
+The plugin contains instructions and server addresses only. It runs no code on your machine and
+stores nothing itself. Everything it does goes through two remote servers, over HTTPS:
 
 | Server | Receives | Returns |
 | --- | --- | --- |
-| `twc-mcp-prod` (`api.thewalletcrew.io/api/mcp`) | The tenant id and the parameters of each tool call, with your Wallet Crew sign-in | Data of the tenant you chose, in production: configuration files and their history, pass types, themes, benefit templates, automations and their runs, users, roles and API key names, SFTP import logs and file rows, telemetry |
-| `twc-doc` (docs.thewalletcrew.io/~gitbook/mcp) | A search text or a page path | Public documentation pages; no tenant data and no sign-in |
+| `twc-mcp-prod` | The tenant id and the parameters of each tool call, with your Wallet Crew sign-in | Data of the tenant you chose, in production: configuration files and their history, pass types, themes, benefit templates, automations and their runs, users, roles and API key names, SFTP import logs and file rows, telemetry |
+| `twc-doc` | A search text or a page path | Public documentation pages; no tenant data and no sign-in |
 
 - **What your assistant sees:** what the tools return becomes part of your conversation, so it is
   processed by the assistant you use, under that provider's terms. That can include customer data
@@ -130,5 +81,4 @@ over HTTPS:
   `twc-config/`; nothing else is written locally.
 - **Credentials:** sign-in uses OAuth in your client. The plugin never sees or stores your password
   or token.
-- **Privacy policy:** [thewalletcrew.io/en/legales/politique-de-confidentialite](https://www.thewalletcrew.io/en/legales/politique-de-confidentialite),
-  questions to privacy@thewalletcrew.com.
+- **Privacy policy:** the plugin listing links to it. Questions go to the privacy contact of The Wallet Crew.

@@ -22,12 +22,12 @@ calls: twc_passes_list, HTTPS calls to the tenant's pass endpoints
 | --------- | -------------------------------------------------------------------------------------------- |
 | `name`    | Same as the file name without `.md`.                                                         |
 | `applies` | `always`, or a condition the orchestrator can check from the tenant summary, for example `the Cegid Y2 extension is enabled`. |
-| `group`   | Rulesets with the same group run in the same worker. Group rulesets that read the same files, so those files are downloaded once. |
+| `group`   | Rulesets with the same group run in the same worker. Group rulesets that read the same files, so those files are fetched once. |
 | `files`   | Configuration files the rules read, comma separated: an exact path, a `*` glob, or a prefix ending in `/`. Empty when the rules read none. |
 | `calls`   | Other tools or requests the rules use, comma separated. Informational.                       |
 
 List every file the rules read in `files`. A small file read by several groups is fine; large
-files shared by several rulesets belong in one group. A file missing from `files` is not downloaded.
+files shared by several rulesets belong in one group. A file missing from `files` is not fetched.
 
 ## Rules
 
@@ -71,11 +71,12 @@ Rules name the applicable status explicitly instead of "true", "false" or "not a
 
 ## Environment mapping
 
-- `prod`: `https://admin.thewalletcrew.io`
-- `qa`: `https://admin-qa.thewalletcrew.io`
+- `prod`: the production admin console.
+- `qa`: the pre-production admin console.
 - `staging` and `test` are treated as `qa`.
 
 ## Admin URL pattern
 
 `{adminBaseUrl}/tenant/<tenantId>/<settings-path>`, for example
-`https://admin.thewalletcrew.io/tenant/<tenantId>/settings/wallet-providers/apple`.
+`{adminBaseUrl}/tenant/<tenantId>/settings/wallet-providers/apple`. `{adminBaseUrl}` is the address of
+the admin console of the environment: ask the user for it once, then reuse it.

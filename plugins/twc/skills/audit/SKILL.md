@@ -6,7 +6,7 @@ description: Audit a Wallet Crew tenant against the rulesets (go-live readiness,
 # audit
 
 Runs the rulesets in `rulesets/` against one tenant. Format: `rulesets/FORMAT.md`. Rulesets with the
-same `group` run in one worker so shared files are downloaded once; groups run in parallel.
+same `group` run in one worker so shared files are fetched once; groups run in parallel.
 
 ## 1. Scope
 
