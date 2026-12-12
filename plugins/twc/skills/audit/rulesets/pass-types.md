@@ -29,7 +29,7 @@ Reads are the Liquid variable paths in every string of the template (Apple and G
 
 ## Fixing
 
-Read only when the user asks to fix findings; workers ignore this section. Local files go under `twc-config/{environment}/{tenantId}/…` (no MCP tool writes raw configuration files). Writes through MCP: qa first, preview, explicit yes.
+Read only when the user asks to fix findings; workers ignore this section. Local files go under `twc-config/{environment}/{tenantId}/…` (no MCP tool writes raw configuration files). Writes through MCP: preview, explicit yes.
 
 ### Fix
 
@@ -62,11 +62,11 @@ previewData:
 ```
 
 Invented values only in a `custom` set, typed as declared; use `type: real` with a `passId`
-(qa preferably) to show a real holder.
+to show a real holder.
 
 ### Write
 
-`twc_pass_types_upsert` (qa first, `get` then send the whole
+`twc_pass_types_upsert` (`get` then send the whole
 definition back with only these changes, show the preview and wait for an explicit yes. Then run
 the `pass-types` ruleset again and list the findings that remain.
 
@@ -86,8 +86,8 @@ that nothing outside templates reads its data first.
 
 ### Writes
 
-- Pass types (`dataProviders`): `twc_pass_types_upsert` (qa first,
-  whole definition, preview + confirmation).
+- Pass types (`dataProviders`): `twc_pass_types_upsert` (whole
+  definition, preview + confirmation).
 - Scripts: no MCP write. Write the file locally under
   `twc-config/{environment}/{tenantId}/server/scripts/…` and the user applies it in the
   console; then `twc_config_test`.

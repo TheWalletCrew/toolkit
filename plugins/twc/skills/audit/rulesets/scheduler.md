@@ -28,11 +28,11 @@ When the tenant has no automation, mark every rule `INFORMATIONAL`.
 
 ## Fixing
 
-Read only when the user asks to fix findings; workers ignore this section. Local files go under `twc-config/{environment}/{tenantId}/…` (no MCP tool writes raw configuration files). Writes through MCP: qa first, preview, explicit yes.
+Read only when the user asks to fix findings; workers ignore this section. Local files go under `twc-config/{environment}/{tenantId}/…` (no MCP tool writes raw configuration files). Writes through MCP: preview, explicit yes.
 
 ### Fix
 
-Only on request, (qa first, preview, explicit yes):
+Only on request (preview, explicit yes):
 - pause: `twc_automations_update` with `isEnabled=false` (keeps it, reversible);
 - fix a reference: `twc_automations_update` with the whole `settings` corrected;
 - delete: `twc_automations_delete`, only for an automation the user confirms is obsolete, and

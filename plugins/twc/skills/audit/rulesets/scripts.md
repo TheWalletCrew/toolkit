@@ -61,7 +61,7 @@ calls: twc_config_test, twc_insights_query
 
 ## Fixing
 
-Read only when the user asks to fix findings; workers ignore this section. Local files go under `twc-config/{environment}/{tenantId}/…` (no MCP tool writes raw configuration files). Writes through MCP: qa first, preview, explicit yes.
+Read only when the user asks to fix findings; workers ignore this section. Local files go under `twc-config/{environment}/{tenantId}/…` (no MCP tool writes raw configuration files). Writes through MCP: preview, explicit yes.
 
 ### Extension script slots
 
@@ -77,4 +77,4 @@ it (`server/extensions.yml`, `scriptId` in pass templates) so both change togeth
 
 No MCP tool writes scripts. Write each corrected file locally under
 `twc-config/{environment}/{tenantId}/server/scripts/…`, with a short list of changes per file.
-The user applies them in the console on qa first; then `twc_config_test` again.
+The user applies them in the console; then `twc_config_test` again.

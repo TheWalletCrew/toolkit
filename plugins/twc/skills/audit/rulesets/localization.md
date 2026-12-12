@@ -33,7 +33,7 @@ calls: twc_tenants_get, twc_config_files_list
 
 ## Fixing
 
-Read only when the user asks to fix findings; workers ignore this section. Local files go under `twc-config/{environment}/{tenantId}/…` (no MCP tool writes raw configuration files). Writes through MCP: qa first, preview, explicit yes.
+Read only when the user asks to fix findings; workers ignore this section. Local files go under `twc-config/{environment}/{tenantId}/…` (no MCP tool writes raw configuration files). Writes through MCP: preview, explicit yes.
 
 ### Correct
 
@@ -45,7 +45,7 @@ Read only when the user asks to fix findings; workers ignore this section. Local
 - Translate missing values from the default language. Mark every value you wrote yourself in
   the report so a native speaker can review it; never invent business wording (prices, legal
   text): leave those for the user.
-- The user applies the files in the admin console (configuration editor), on qa first.
+- The user applies the files in the admin console (configuration editor).
 
 ### Answer
 

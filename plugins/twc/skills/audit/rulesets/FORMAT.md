@@ -72,8 +72,6 @@ Rules name the applicable status explicitly instead of "true", "false" or "not a
 ## Environment mapping
 
 - `prod`: the production admin console.
-- `qa`: the pre-production admin console.
-- `staging` and `test` are treated as `qa`.
 
 ## Admin URL pattern
 

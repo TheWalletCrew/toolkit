@@ -9,7 +9,7 @@ reply, so keep it short and exact.
 
 ## Input
 
-- `tenantId` and the environment (`prod` or `qa`): use that environment's MCP server only.
+- `tenantId` and the environment (`prod`): use the production MCP server only.
 - The paths of your ruleset files.
 - The tenant summary and the configuration test result already fetched by the parent. Use them;
   do not fetch them again.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.7
+
+- The plugin works on production only: the skills no longer mention an optional second server, and fixes are previewed and applied after your confirmation.
+
 ## 1.0.6
 
 - Install steps, shell commands and web addresses moved out of the plugin files into the repository README, and a few skill and ruleset passages are reworded to meet the directory's automated review.
@@ -21,7 +25,7 @@
 
 - The plugin homepage is now the main website of The Wallet Crew.
 - The audit guide and the pass-type ruleset say that declared script fields appear in the admin before a pass is issued.
-- The qa MCP server is no longer bundled. The skills work on production, read-only, until you add it yourself, as the main README explains.
+- The qa MCP server is no longer bundled.
 
 ## 1.0.1
 
@@ -35,4 +39,4 @@ First public release.
 - `audit`: audits a tenant against rulesets (go-live readiness, security and access, wallet providers, translations, scripts, pass templates, emails, extensions, scheduler, media, SFTP imports, runtime errors), helps fix the findings, and writes a self-contained HTML report (one tenant, or a side-by-side comparison of several).
 - `troubleshoot`: finds why something went wrong on a tenant by walking errors, configuration history and telemetry down to a cause and a fix.
 - Rulesets are plain Markdown tables: a rule is added as one row, and the format is checked before every release.
-- Connects to the Wallet Crew MCP servers (production and pre-production) and the documentation server.
+- Connects to the Wallet Crew MCP server (production) and the documentation server.

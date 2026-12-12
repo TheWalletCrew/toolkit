@@ -8,8 +8,8 @@ The public documentation is linked from the plugin listing.
 
 1. **Your account:** a Wallet Crew contract, a tenant, and a login to the admin console.
 2. **Connect:** enable the plugin and sign in once (OAuth) on the first MCP call.
-3. **Ask your assistant:** a skill reads the tenant and reports findings. It works on production, read-only, unless your administrator adds the optional qa server.
-4. **Apply fixes:** pass types are previewed, then applied after your confirmation. Other files are applied in the console, qa first.
+3. **Ask your assistant:** a skill reads the tenant and reports findings. It works on production, read-only.
+4. **Apply fixes:** pass types are previewed, then applied after your confirmation. Other files are applied in the console.
 
 ## Before you start
 
@@ -52,7 +52,7 @@ Each skill is a folder with a `SKILL.md` file: a `name` and a `description` in i
 plain Markdown instructions. The skills are called `/twc:audit` and `/twc:troubleshoot`, and also
 load on their own from the request. Nothing in them depends on one assistant.
 
-Installation, the optional qa server and local testing are described in the repository's main README.
+Installation and local testing are described in the repository's main README.
 
 ## Writes
 
@@ -60,7 +60,7 @@ Only two things are written through MCP: pass types (templates, `dataProviders`,
 `twc_pass_types_upsert`) and automations (pause, fix, or delete one the user confirms is obsolete,
 `twc_automations_update` and `twc_automations_delete`). Locales and scripts have no write tool: the
 skills write the corrected files to `twc-config/{environment}/{tenantId}/…`, to be applied in the
-admin console, on qa first.
+admin console.
 
 ## Data and privacy
 

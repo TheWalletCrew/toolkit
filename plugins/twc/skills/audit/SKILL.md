@@ -10,12 +10,10 @@ same `group` run in one worker so shared files are fetched once; groups run in p
 
 ## 1. Scope
 
-Settle three things, asking only for what is missing: the **environment** (`prod` or `qa`;
-`staging` and `test` mean `qa`), the **tenant** (its id comes from
-`twc_tenants_list` of that environment, never from a name), and the **rulesets** (all, or a list).
-The plugin provides the `twc-mcp-prod` server. The `twc-mcp-qa` server is optional and added by the
-user (see the README): default to `qa` and say so when it is connected, otherwise work on `prod`,
-read-only, and say so. Use that environment's server only, and name it in every answer.
+Settle two things, asking only for what is missing: the **tenant** (its id comes from
+`twc_tenants_list`, never from a name), and the **rulesets** (all, or a list).
+The plugin provides the `twc-mcp-prod` server: work on `prod`, read-only unless the user asks for a fix,
+and name the environment in every answer.
 
 ## 2. Common data: one parallel batch
 
@@ -55,7 +53,7 @@ user where it is. The file is self-contained; do not publish it anywhere unless 
 ## 7. Fix
 
 Only when asked. Read the `## Fixing` section of each ruleset with findings. Writes through MCP:
-qa first, `get` then send the whole definition back for pass types, show the preview and wait for an
+`get` then send the whole definition back for pass types, show the preview and wait for an
 explicit yes. Then run the ruleset again and list what remains.
 
 ## Add a rule
