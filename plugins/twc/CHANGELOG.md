@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.22
+
+- A third skill: a check of the file imports of a tenant.
+
 ## 1.0.21
 
 - Wording changes in the security and access check.
