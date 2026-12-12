@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.20
+
+- The security and access check is a self-contained skill.
+
 ## 1.0.19
 
 - A second skill: a security and access check of a tenant.
