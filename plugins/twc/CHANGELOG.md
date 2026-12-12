@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.17
+
+- A shorter listing description that fits the listing page, and contact details for documentation and support.
+
 ## 1.0.16
 
 - The guide is back to the published wording.

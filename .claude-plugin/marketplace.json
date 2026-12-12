@@ -20,13 +20,12 @@
         "gift-card",
         "coupon",
         "membership-card",
-        "event-ticket",
         "push-notifications",
         "marketing-automation",
         "customer-engagement",
         "retail"
       ],
-      "description": "Create, animate and distribute Apple Wallet and Google Wallet passes from your AI assistant: pass templates, live updates, notifications, automations and campaigns on The Wallet Crew."
+      "description": "Create, animate and distribute Apple Wallet and Google Wallet passes by talking to your AI assistant. Design pass templates and themes, issue passes and preview them in both wallets, update them live on your customers' phones, run automations and campaigns, and follow activity and imports. Every change is previewed and needs your confirmation."
     }
   ]
 }
