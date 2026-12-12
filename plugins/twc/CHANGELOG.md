@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.19
+
+- A second skill: a security and access check of a tenant.
+
 ## 1.0.18
 
 - A first skill: an overview of a tenant, read-only.
