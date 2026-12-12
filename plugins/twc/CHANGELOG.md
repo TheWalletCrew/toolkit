@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.21
+
+- Wording changes in the security and access check.
+
 ## 1.0.20
 
 - The security and access check is a self-contained skill.
