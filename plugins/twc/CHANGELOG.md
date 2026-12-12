@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.12
+
+- A fuller description and guide, and a listing icon.
+
 ## 1.0.11
 
 - The public plugin is limited to the two Wallet Crew servers. The skills stay with the team for now.

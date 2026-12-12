@@ -26,7 +26,7 @@
         "membership-card",
         "mcp"
       ],
-      "description": "Connects your AI assistant to your Wallet Crew tenant, for Apple Wallet and Google Wallet passes: loyalty cards, gift cards, tickets and coupons. Requires a Wallet Crew account with access to the tenant."
+      "description": "Work on your Apple Wallet and Google Wallet passes by talking to your AI assistant. It connects to your own tenant on The Wallet Crew platform to read its configuration and the history of every change, review pass templates, themes and benefit templates, look at issued passes and preview them as both wallets draw them, follow automations and what each run did, check users, roles and API keys, investigate file imports, and query telemetry to see what happened and when. Built for loyalty cards, gift cards, event tickets, coupons and membership cards. Every change is previewed and needs your confirmation, and only runs when your tenant allows it. A second server searches the public documentation of The Wallet Crew. Requires a Wallet Crew account with access to the tenant."
     }
   ]
 }

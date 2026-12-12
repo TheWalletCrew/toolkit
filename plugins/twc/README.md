@@ -1,6 +1,26 @@
 # The Wallet Crew: Apple Wallet and Google Wallet passes
 
-Connects your AI assistant to your tenant on The Wallet Crew platform, for **Apple Wallet and Google Wallet passes**: loyalty cards, gift cards, event tickets, coupons and membership cards. The plugin is named `twc`.
+Work on your **Apple Wallet and Google Wallet passes** by talking to your AI assistant. The plugin connects it to your own tenant on The Wallet Crew platform, so it can look at the real configuration, passes and activity of your loyalty cards, gift cards, event tickets, coupons, membership cards and access badges, and explain what it finds. The plugin is named `twc`.
+
+## What you can do
+
+- **Understand a tenant:** its status, languages, custom domain and enabled extensions; its configuration files, the history of every change, what changed between two dates, and whether the configuration is valid.
+- **Pass templates and themes:** read pass types, themes, benefit templates and pass pages, and, with your confirmation, create or update them, images included.
+- **Passes and benefits:** list and read issued passes, preview a pass exactly as Apple Wallet and Google Wallet draw it, issue a pass or update one.
+- **Automations and campaigns:** see every automation and what each run did, pause or fix one, and create campaigns.
+- **File imports:** follow the SFTP inbox, read the log of each import, and see which rows were refused and why.
+- **Access:** list users, roles, permissions and API keys. Key values are never exposed.
+- **Activity and errors:** query telemetry to find when an error started, how often it happens and what it affects.
+- **Documentation:** search the public documentation of The Wallet Crew without leaving the conversation.
+
+## Things you can ask
+
+- "Who has access to tenant X, and who has not logged in for a year?"
+- "Why did last night's SFTP import fail on tenant X?"
+- "What changed in the configuration of tenant X since Monday?"
+- "Show me the loyalty pass of tenant X as it appears in both wallets."
+- "Which automations of tenant X failed this week?"
+- "What errors did tenant X have last week, and when did they start?"
 
 ## Who it is for
 
