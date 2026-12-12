@@ -1,6 +1,6 @@
 # The Wallet Crew: Apple Wallet and Google Wallet passes
 
-Skills and remote servers from The Wallet Crew to build, audit and troubleshoot **Apple Wallet and Google Wallet passes** (loyalty cards, gift cards, event tickets, coupons, membership cards) on your tenant. The plugin is named `twc`.
+Skills and remote servers from The Wallet Crew to audit your tenant for **Apple Wallet and Google Wallet passes** (loyalty cards, gift cards, event tickets, coupons, membership cards) on your tenant. The plugin is named `twc`.
 
 ## How it works
 
@@ -28,24 +28,22 @@ Without them the servers refuse to sign you in and the tenant skills have nothin
 
 Once the plugin is enabled, ask for example:
 
-- "Audit tenant X before go-live."
-- "Check the translations of tenant X."
+- "Audit tenant X."
 - "Who has access to tenant X?"
-- "What failed last week on tenant X?"
+- "Are the API keys of tenant X set up correctly?"
 - "Why did last night's SFTP import fail on tenant X?"
-- "Review the Apple Wallet and Google Wallet pass templates of tenant X."
-- "Preview a pass of tenant X as it appears in both wallets."
+- "What runtime errors did tenant X have last week?"
+- "Are the media files of tenant X fine for wallets?"
 
 ## Contents
 
 | Item                 | Purpose                                                                                      |
 | -------------------- | -------------------------------------------------------------------------------------------- |
 | skill `audit`        | Audits a tenant against the rulesets, helps fix the findings, adds a rule after an incident  |
-| skill `troubleshoot` | Finds why something went wrong: errors, history, telemetry                                   |
 | server `twc-mcp-prod`| The production server of The Wallet Crew                                                     |
 | server `twc-doc`     | Search in the public documentation                                                           |
 
-The skills are called `/twc:audit` and `/twc:troubleshoot`, and also load on their own from the request.
+The skill is called `/twc:audit` and also loads on its own from the request.
 
 ## Writes
 

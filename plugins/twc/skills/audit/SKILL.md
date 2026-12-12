@@ -1,6 +1,6 @@
 ---
 name: audit
-description: Audit a Wallet Crew tenant against the rulesets (go-live readiness, security and access, wallet providers, translations, scripts, pass templates, emails, extensions, scheduler, media, SFTP imports, runtime errors), report PASS, FAILED or WARNING per rule, help fix the findings, or add a rule after an incident. Use for "audit this tenant", "is it ready to go live", "what is wrong with this tenant", "who has access", "check the translations", "fix the findings", "add a rule".
+description: Audit a Wallet Crew tenant against the rulesets (security and access, media, SFTP imports, runtime errors), report PASS, FAILED or WARNING per rule, help fix the findings, or add a rule after an incident. Use for "audit this tenant", "is it ready to go live", "what is wrong with this tenant", "who has access", "check the translations", "fix the findings", "add a rule".
 ---
 
 # audit
@@ -19,7 +19,7 @@ and name the environment in every answer.
 
 `twc_tenants_get`, `twc_config_test`, and one search for the header lines `name:`, `applies:`,
 `group:`, `files:`, `calls:` across `rulesets/*.md`. If `twc_config_test` fails because it has too
-many errors to return, record rule GEN-3 as `FAILED` and carry on.
+many errors to return, record the configuration test as `FAILED` and carry on.
 
 ## 3. Select
 
@@ -44,10 +44,7 @@ Answer with: tenant, environment, date; a count per status; **READY** when nothi
 **NOT READY**; the `FAILED` and `WARNING` rules with the value found next to the value expected and the
 fix. A check that cannot run is `BLOCKED` with the error. Personal data (emails) only where needed.
 
-Then write the **HTML report**: copy the HTML in the code block of `report-template.md` (this skill's folder), set its `REPORT` constant to
-the merged results as JSON with every `<` written as `\u003c` (a name or finding containing `</script>` would otherwise close the script) (answers from step 5 go into `results`, manual rules included; `manual` keeps only what is still unanswered) (the schema is in the comment at the top of the template: the workers' `results`,
-`questions` and `manual`, plus the tenant summary), and save it as `twc-reports/{tenant}-{date}.html`.
-Several tenants audited together make one comparison report, `twc-reports/audit-{date}.html`. Tell the
+Then write the **report** as one self-contained page, following `report-layout.md`, from the merged results (answers from step 5 go into the results, manual rules included; the manual list keeps only what is still unanswered). Save it in a local folder named twc-reports, named after the tenant and the date. Several tenants audited together make one comparison report, named after the date. Tell the
 user where it is. The file is self-contained; do not publish it anywhere unless asked.
 
 ## 7. Fix

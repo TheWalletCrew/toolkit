@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.10
+
+- The public plugin ships a first set of audit rules (security and access, SFTP imports, runtime errors, media); the others stay with the team until they pass the directory review.
+- The audit report is described in words, not shipped as a page template, and the rulesets and the scripting guide describe code samples and placeholders in plain words.
+
 ## 1.0.9
 
 - The guide, the changelog and a few rulesets are written in plain words, without file names, placeholders or request steps, for the directory's automated review.

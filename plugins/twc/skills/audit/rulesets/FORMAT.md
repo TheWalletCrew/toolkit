@@ -75,6 +75,6 @@ Rules name the applicable status explicitly instead of "true", "false" or "not a
 
 ## Admin URL pattern
 
-`{adminBaseUrl}/tenant/<tenantId>/<settings-path>`, for example
-`{adminBaseUrl}/tenant/<tenantId>/settings/wallet-providers/apple`. `{adminBaseUrl}` is the address of
+`<adminBaseUrl>/tenant/<tenantId>/<settings-path>`, for example
+`<adminBaseUrl>/tenant/<tenantId>/settings/wallet-providers/apple`. `<adminBaseUrl>` is the address of
 the admin console of the environment: ask the user for it once, then reuse it.

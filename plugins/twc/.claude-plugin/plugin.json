@@ -1,8 +1,8 @@
 {
   "name": "twc",
   "displayName": "The Wallet Crew: Apple & Google Wallet passes",
-  "version": "1.0.9",
-  "description": "Build, audit and troubleshoot Apple Wallet and Google Wallet passes on your Wallet Crew tenant from your AI assistant: check its configuration, access, translations, scripts and automations, investigate errors and failed imports, and fix pass templates for loyalty cards, gift cards, tickets and coupons. Requires a Wallet Crew account with access to the tenant.",
+  "version": "1.0.10",
+  "description": "Audit your Wallet Crew tenant for Apple Wallet and Google Wallet passes from your AI assistant: check who has access and how API keys are set up, SFTP imports, runtime errors and media files for loyalty cards, gift cards, tickets and coupons. Requires a Wallet Crew account with access to the tenant.",
   "author": {
     "name": "The Wallet Crew",
     "email": "support@thewalletcrew.com",
@@ -35,7 +35,6 @@
     "secutix",
     "pass-template",
     "audit",
-    "troubleshooting",
     "mcp"
   ]
 }

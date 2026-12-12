@@ -37,9 +37,7 @@ reply, so keep it short and exact.
 
 One JSON object, nothing else (no prose, no code fence), so the parent can merge it into a report:
 
-{"results":[{"id":"SEC-1","name":"…","status":"PASS","notes":""}],
- "questions":[{"id":"SEC-3","question":"…"}],
- "manual":[{"id":"SEC-4","name":"…","action":"the exact URL or action"}]}
+an object with three lists. `results`: one entry per rule with `id`, `name`, `status` and `notes`. `questions`: one entry per open question with `id` and `question`. `manual`: one entry per manual rule with `id`, `name` and `action` (the exact address or action).
 
 - `results`: one entry per automated rule, in rule order. `notes` is empty for `PASS`, otherwise the value found and the value expected, short.
 - `questions`: raised by automated rules; empty array if none.

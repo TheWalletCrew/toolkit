@@ -28,7 +28,7 @@ calls: twc_tenants_get, twc_security_api_keys_list, twc_security_users_list, twc
 | SEC-12 | Administrators are few and every user has a role | A tenant with many administrators, or a user with a null `tenantRole`, has access nobody has decided on. | Use `twc_security_users_list`. Mark `WARNING` when more than 5 users have `tenantRole` `administrator`, and for each user whose `tenantRole` is null. | automated |
 | SEC-13 | No blocked user left on the tenant | A blocked user is already cut off and is clutter to delete. | Use `twc_security_users_list`. Mark `INFORMATIONAL` and list every user where `blocked` is true. | automated |
 | SEC-14 | Roles are coherent | A scope that no longer exists, full access on a non-administrator role, or a role nobody holds each signal a configuration mistake. | Use `twc_security_roles_list` and `twc_security_users_list`. Mark `FAILED` for a role with a non-empty `unknownScopes`. Mark `WARNING` for a role with `fullAccess` true other than the administrator role, and for a role that no user holds. | automated |
-| SEC-15 | Recent security changes are expected | A change to the security settings by someone unexpected is the first thing to check after an access incident. | Use `twc_config_history_list` with `paths` set to the path of the security settings. Display the last changes (date, author) and ask the human to flag any unexpected author. | manual |
+| SEC-15 | Recent security changes are expected | A change to `security.yml` by someone unexpected is the first thing to check after an access incident. | Use `twc_config_history_list` with `paths` `["security.yml"]`. Display the last changes (date, author) and ask the human to flag any unexpected author. | manual |
 
 ## Fixing
 
