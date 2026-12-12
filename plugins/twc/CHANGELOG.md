@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.14
+
+- The guide is reworded to follow the listing description.
+
 ## 1.0.13
 
 - The listing describes creating, animating and distributing passes, with new keywords and a new category. The privacy policy is declared in the manifest. The listing icon is held back until the directory review accepts the image.
