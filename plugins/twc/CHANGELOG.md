@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.5
+
+- The plugin no longer ships an image: the directory review cannot check binary files.
+
 ## 1.0.4
 
 - The listing icon sits next to the manifest, where the plugin directory expects it, and the documentation no longer names the file.
