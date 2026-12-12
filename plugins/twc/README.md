@@ -83,6 +83,7 @@ plain `SKILL.md` files: copy `skills/` into the folder your tool reads skills fr
 | `.claude-plugin/plugin.json` | Claude plugin manifest: name, version        |
 | `skills/<name>/SKILL.md`     | The skills                                   |
 | `.mcp.json`                  | The MCP servers the plugin provides          |
+| `icon.png`                   | Icon shown in the plugin directory listing   |
 | `agents/rules-worker.md`     | Worker the `audit` skill starts for each package of rulesets |
 | `skills/audit/rulesets/` | The rulesets, one file each; format in `FORMAT.md`     |
 

@@ -1,6 +1,7 @@
 {
   "name": "twc",
-  "version": "1.0.2",
+  "displayName": "The Wallet Crew",
+  "version": "1.0.3",
   "description": "Work on your Wallet Crew tenant from your AI assistant: check its configuration, audit access, review translations, scripts and automations, investigate errors and failed imports, and fix pass templates, through the Wallet Crew MCP servers. Requires a Wallet Crew account with access to the tenant.",
   "author": {
     "name": "The Wallet Crew",
@@ -10,9 +11,10 @@
   "homepage": "https://www.thewalletcrew.io",
   "repository": "https://github.com/TheWalletCrew/toolkit",
   "license": "MIT",
-  "icon": ".claude-plugin/icon.png",
+  "icon": "./icon.png",
   "privacyPolicyUrl": "https://www.thewalletcrew.io/en/legales/politique-de-confidentialite",
   "documentationUrl": "https://docs.thewalletcrew.io",
+  "supportUrl": "https://support.thewalletcrew.io",
   "keywords": [
     "thewalletcrew",
     "the-wallet-crew",
@@ -20,6 +22,8 @@
     "digital-wallet",
     "apple-wallet",
     "google-wallet",
+    "passkit",
+    "pkpass",
     "wallet-pass",
     "loyalty-card",
     "gift-card",
