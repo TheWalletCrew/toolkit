@@ -1,8 +1,13 @@
 # Changelog
 
+## 1.0.4
+
+- The listing icon sits next to the manifest, where the plugin directory expects it, and the documentation no longer names the file.
+- The description, display name and README now say what the plugin is for (Apple Wallet and Google Wallet passes) and list more example prompts.
+
 ## 1.0.3
 
-- The listing icon moves to the plugin root (`icon.png`, referenced as `./icon.png`), and the manifest adds a display name, a support link, and the `passkit` and `pkpass` keywords. The marketplace entry gets a category and search tags.
+- The manifest adds a display name, a support link, and the `passkit` and `pkpass` keywords. The marketplace entry gets a category and search tags.
 
 ## 1.0.2
 

@@ -5,7 +5,7 @@
     "email": "contact@thewalletcrew.com"
   },
   "metadata": {
-    "description": "Tools from The Wallet Crew: skills and MCP servers to work with your tenant."
+    "description": "Tools from The Wallet Crew for building Apple Wallet and Google Wallet passes: skills and MCP servers to audit and troubleshoot your tenant."
   },
   "plugins": [
     {
@@ -26,7 +26,7 @@
         "membership-card",
         "mcp"
       ],
-      "description": "Work on your Wallet Crew tenant from your AI assistant: check its configuration, audit access, review translations, scripts and automations, investigate errors and failed imports, and fix pass templates. Requires a Wallet Crew account with access to the tenant."
+      "description": "Build, audit and troubleshoot Apple Wallet and Google Wallet passes on your Wallet Crew tenant from your AI assistant: check its configuration, access, translations, scripts and automations, investigate errors and failed imports, and fix pass templates for loyalty cards, gift cards, tickets and coupons. Requires a Wallet Crew account with access to the tenant."
     }
   ]
 }

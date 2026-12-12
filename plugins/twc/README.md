@@ -1,6 +1,6 @@
-# twc
+# The Wallet Crew: Apple Wallet and Google Wallet passes
 
-Skills and MCP servers from The Wallet Crew for working on a tenant.
+Skills and MCP servers from The Wallet Crew to build, audit and troubleshoot **Apple Wallet and Google Wallet passes** (loyalty cards, gift cards, event tickets, coupons, membership cards) on your tenant. The plugin is named `twc`.
 
 Documentation: [docs.thewalletcrew.io](https://docs.thewalletcrew.io)
 
@@ -35,6 +35,9 @@ After installing (below), ask for example:
 - "Check the translations of tenant X."
 - "Who has access to tenant X?"
 - "What failed last week on tenant X?"
+- "Why did last night's SFTP import fail on tenant X?"
+- "Review the Apple Wallet and Google Wallet pass templates of tenant X."
+- "Preview a pass of tenant X as it appears in both wallets."
 
 ## Contents
 
@@ -83,7 +86,6 @@ plain `SKILL.md` files: copy `skills/` into the folder your tool reads skills fr
 | `.claude-plugin/plugin.json` | Claude plugin manifest: name, version        |
 | `skills/<name>/SKILL.md`     | The skills                                   |
 | `.mcp.json`                  | The MCP servers the plugin provides          |
-| `icon.png`                   | Icon shown in the plugin directory listing   |
 | `agents/rules-worker.md`     | Worker the `audit` skill starts for each package of rulesets |
 | `skills/audit/rulesets/` | The rulesets, one file each; format in `FORMAT.md`     |
 
