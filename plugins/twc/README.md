@@ -1,29 +1,26 @@
 # The Wallet Crew: Apple Wallet and Google Wallet passes
 
-Skills and MCP servers from The Wallet Crew to build, audit and troubleshoot **Apple Wallet and Google Wallet passes** (loyalty cards, gift cards, event tickets, coupons, membership cards) on your tenant. The plugin is named `twc`.
-
-The public documentation of The Wallet Crew covers the platform itself.
+Skills and remote servers from The Wallet Crew to build, audit and troubleshoot **Apple Wallet and Google Wallet passes** (loyalty cards, gift cards, event tickets, coupons, membership cards) on your tenant. The plugin is named `twc`.
 
 ## How it works
 
 1. **Your account:** a Wallet Crew contract, a tenant, and a login to the admin console.
-2. **Connect:** enable the plugin and sign in once (OAuth) on the first MCP call.
+2. **Sign in once:** the first call to a Wallet Crew server asks you to sign in.
 3. **Ask your assistant:** a skill reads the tenant and reports findings. It works on production, read-only.
 4. **Apply fixes:** pass types are previewed, then applied after your confirmation. Other files are applied in the console.
 
 ## Before you start
 
 This is a **business tool for The Wallet Crew platform**, not a general-purpose plugin. Most of it
-talks to a live tenant through the Wallet Crew MCP servers, so you need:
+talks to a live tenant, so you need:
 
 - a **contract with The Wallet Crew** and at least one **tenant** on the platform;
 - a **login to the admin console** with access to that tenant.
 
-Without them the MCP servers refuse to authenticate and the tenant skills have nothing to work on.
+Without them the servers refuse to sign you in and the tenant skills have nothing to work on.
 
-- **First connection:** the first call to a `twc-mcp-*` server opens a sign-in (OAuth). In Claude, `/mcp` shows the status.
-- **Access:** the tenants and environments you can reach follow your account.
-- **Writes:** a write only runs when the tenant allows MCP writes and you have enabled them in the console for a limited time. Every write shows a preview and needs your confirmation. Skills are read-only by default.
+- **Access:** the tenants you can reach follow your account.
+- **Writes:** a write only runs when the tenant allows it and you have enabled writes in the console for a limited time. Every write shows a preview and needs your confirmation. Skills are read-only by default.
 - **Who for:** customers and the support team working on a tenant.
 - **Access or onboarding help:** contact your Wallet Crew account manager or support.
 
@@ -45,27 +42,22 @@ Once the plugin is enabled, ask for example:
 | -------------------- | -------------------------------------------------------------------------------------------- |
 | skill `audit`        | Audits a tenant against the rulesets, helps fix the findings, adds a rule after an incident  |
 | skill `troubleshoot` | Finds why something went wrong: errors, history, telemetry                                   |
-| MCP `twc-mcp-prod`   | The production server of The Wallet Crew                                                     |
-| MCP `twc-doc`        | Search in the public documentation                                                           |
+| server `twc-mcp-prod`| The production server of The Wallet Crew                                                     |
+| server `twc-doc`     | Search in the public documentation                                                           |
 
-Each skill is a folder with a `SKILL.md` file: a `name` and a `description` in its frontmatter, and
-plain Markdown instructions. The skills are called `/twc:audit` and `/twc:troubleshoot`, and also
-load on their own from the request. Nothing in them depends on one assistant.
-
-Setup instructions are in the main README of this repository.
+The skills are called `/twc:audit` and `/twc:troubleshoot`, and also load on their own from the request.
 
 ## Writes
 
-Only two things are written through MCP: pass types (templates, `dataProviders`, `previewData`,
-`twc_pass_types_upsert`) and automations (pause, fix, or delete one the user confirms is obsolete,
-`twc_automations_update` and `twc_automations_delete`). Locales and scripts have no write tool: the
-skills write the corrected files to `twc-config/<environment>/<tenantId>/`, to be applied in the
-admin console.
+Only two things are written: pass types (templates, data providers, preview data) and automations
+(pause, fix, or delete one the user confirms is obsolete). Locales and scripts have no write tool: the
+skills write the corrected files to a local folder named twc-config, with one subfolder per environment and
+tenant, to be applied in the admin console.
 
 ## Data and privacy
 
 The plugin contains instructions and the definition of two remote servers only. It runs no code on your machine and
-stores nothing itself. Everything it does goes through two remote servers, over HTTPS:
+stores nothing itself.
 
 | Server | Receives | Returns |
 | --- | --- | --- |
@@ -77,8 +69,7 @@ stores nothing itself. Everything it does goes through two remote servers, over 
   held in a tenant (SFTP rows, pass holders' data in telemetry). The skills read only what the
   question needs, but you should use them on tenants you are allowed to work on.
 - **What is kept:** the Wallet Crew servers record each call (tool, tenant, user) for audit and
-  operations. The `audit` skill can write an HTML report and corrected files on your machine, under
-  `twc-config/`; nothing else is written locally.
-- **Credentials:** sign-in uses OAuth in your client. The plugin never sees or stores your password
+  operations. The `audit` skill can write a report and corrected files on your machine; nothing else is written locally.
+- **Credentials:** the sign-in happens in your client. The plugin never sees or stores your password
   or token.
 - **Privacy policy:** shown with the plugin listing. Questions go to the privacy contact of The Wallet Crew.
