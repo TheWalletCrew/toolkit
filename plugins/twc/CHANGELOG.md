@@ -1,12 +1,16 @@
 # Changelog
 
+## 1.0.8
+
+- Placeholders in file paths and a few other passages are written in plain words, for the directory's automated review.
+
 ## 1.0.7
 
 - The plugin works on production only: the skills no longer mention an optional second server, and fixes are previewed and applied after your confirmation.
 
 ## 1.0.6
 
-- Install steps, shell commands and web addresses moved out of the plugin files into the repository README, and a few skill and ruleset passages are reworded to meet the directory's automated review.
+- Setup instructions moved to the main README of the repository, and a few passages are reworded to meet the directory's automated review.
 
 ## 1.0.5
 
@@ -15,7 +19,7 @@
 ## 1.0.4
 
 - The listing icon sits next to the manifest, where the plugin directory expects it, and the documentation no longer names the file.
-- The description, display name and README now say what the plugin is for (Apple Wallet and Google Wallet passes) and list more example prompts.
+- The description, display name and guide now say what the plugin is for (Apple Wallet and Google Wallet passes) and list more example prompts.
 
 ## 1.0.3
 

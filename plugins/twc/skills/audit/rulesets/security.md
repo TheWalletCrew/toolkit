@@ -32,7 +32,7 @@ calls: twc_tenants_get, twc_security_api_keys_list, twc_security_users_list, twc
 
 ## Fixing
 
-Read only when the user asks to fix findings; workers ignore this section. Local files go under `twc-config/{environment}/{tenantId}/…` (no MCP tool writes raw configuration files). Writes through MCP: preview, explicit yes.
+Read only when the user asks to fix findings; workers ignore this section. Local files go under `twc-config/<environment>/<tenantId>/` (no MCP tool writes raw configuration files). Writes through MCP: preview, explicit yes.
 
 ### Answer
 

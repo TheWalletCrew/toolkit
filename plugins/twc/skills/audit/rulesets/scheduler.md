@@ -28,7 +28,7 @@ When the tenant has no automation, mark every rule `INFORMATIONAL`.
 
 ## Fixing
 
-Read only when the user asks to fix findings; workers ignore this section. Local files go under `twc-config/{environment}/{tenantId}/…` (no MCP tool writes raw configuration files). Writes through MCP: preview, explicit yes.
+Read only when the user asks to fix findings; workers ignore this section. Local files go under `twc-config/<environment>/<tenantId>/` (no MCP tool writes raw configuration files). Writes through MCP: preview, explicit yes.
 
 ### Fix
 

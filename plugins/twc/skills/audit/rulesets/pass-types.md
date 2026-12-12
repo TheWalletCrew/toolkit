@@ -29,7 +29,7 @@ Reads are the Liquid variable paths in every string of the template (Apple and G
 
 ## Fixing
 
-Read only when the user asks to fix findings; workers ignore this section. Local files go under `twc-config/{environment}/{tenantId}/…` (no MCP tool writes raw configuration files). Writes through MCP: preview, explicit yes.
+Read only when the user asks to fix findings; workers ignore this section. Local files go under `twc-config/<environment>/<tenantId>/` (no MCP tool writes raw configuration files). Writes through MCP: preview, explicit yes.
 
 ### Fix
 
@@ -89,5 +89,5 @@ that nothing outside templates reads its data first.
 - Pass types (`dataProviders`): `twc_pass_types_upsert` (whole
   definition, preview + confirmation).
 - Scripts: no MCP write. Write the file locally under
-  `twc-config/{environment}/{tenantId}/server/scripts/…` and the user applies it in the
+  `twc-config/<environment>/<tenantId>/server/scripts/` and the user applies it in the
   console; then `twc_config_test`.

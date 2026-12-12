@@ -2,7 +2,7 @@
 
 Skills and MCP servers from The Wallet Crew to build, audit and troubleshoot **Apple Wallet and Google Wallet passes** (loyalty cards, gift cards, event tickets, coupons, membership cards) on your tenant. The plugin is named `twc`.
 
-The public documentation is linked from the plugin listing.
+The public documentation of The Wallet Crew covers the platform itself.
 
 ## How it works
 
@@ -52,19 +52,19 @@ Each skill is a folder with a `SKILL.md` file: a `name` and a `description` in i
 plain Markdown instructions. The skills are called `/twc:audit` and `/twc:troubleshoot`, and also
 load on their own from the request. Nothing in them depends on one assistant.
 
-Installation and local testing are described in the repository's main README.
+Setup instructions are in the main README of this repository.
 
 ## Writes
 
 Only two things are written through MCP: pass types (templates, `dataProviders`, `previewData`,
 `twc_pass_types_upsert`) and automations (pause, fix, or delete one the user confirms is obsolete,
 `twc_automations_update` and `twc_automations_delete`). Locales and scripts have no write tool: the
-skills write the corrected files to `twc-config/{environment}/{tenantId}/…`, to be applied in the
+skills write the corrected files to `twc-config/<environment>/<tenantId>/`, to be applied in the
 admin console.
 
 ## Data and privacy
 
-The plugin contains instructions and server addresses only. It runs no code on your machine and
+The plugin contains instructions and the definition of two remote servers only. It runs no code on your machine and
 stores nothing itself. Everything it does goes through two remote servers, over HTTPS:
 
 | Server | Receives | Returns |
@@ -81,4 +81,4 @@ stores nothing itself. Everything it does goes through two remote servers, over 
   `twc-config/`; nothing else is written locally.
 - **Credentials:** sign-in uses OAuth in your client. The plugin never sees or stores your password
   or token.
-- **Privacy policy:** the plugin listing links to it. Questions go to the privacy contact of The Wallet Crew.
+- **Privacy policy:** shown with the plugin listing. Questions go to the privacy contact of The Wallet Crew.

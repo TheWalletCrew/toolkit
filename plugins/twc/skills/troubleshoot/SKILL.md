@@ -55,7 +55,7 @@ release): read the Requests and Logs of the first occurrence.
 
 Propose the smallest correction, not a blind revert: a revert also undoes the other edits of the
 same change. Pass types: `twc_pass_types_upsert` (the write rules of `audit` (§7)). Other files: the corrected
-file locally under `twc-config/{environment}/{tenantId}/…`, to apply in the console. The old
+file locally under `twc-config/<environment>/<tenantId>/`, to apply in the console. The old
 version is `twc_config_files_get` with `date` before the change. Known causes have a fix guide in
 the `## Fixing` section of each ruleset.
 

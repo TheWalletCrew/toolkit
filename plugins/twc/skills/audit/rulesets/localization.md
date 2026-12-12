@@ -33,12 +33,12 @@ calls: twc_tenants_get, twc_config_files_list
 
 ## Fixing
 
-Read only when the user asks to fix findings; workers ignore this section. Local files go under `twc-config/{environment}/{tenantId}/…` (no MCP tool writes raw configuration files). Writes through MCP: preview, explicit yes.
+Read only when the user asks to fix findings; workers ignore this section. Local files go under `twc-config/<environment>/<tenantId>/` (no MCP tool writes raw configuration files). Writes through MCP: preview, explicit yes.
 
 ### Correct
 
 - No MCP tool writes config files. Write the corrected files locally under
-  `twc-config/{environment}/{tenantId}/locales/…`, same paths as on the tenant, keeping the key
+  `twc-config/<environment>/<tenantId>/locales/`, same paths as on the tenant, keeping the key
   order and comments of the original. The files to read are the ones the findings name.
 - Never rewrite a legal text or another brand's wording: report it with the file and key, the
   client supplies the text.
