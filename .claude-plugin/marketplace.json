@@ -5,28 +5,28 @@
     "email": "contact@thewalletcrew.com"
   },
   "metadata": {
-    "description": "Tools from The Wallet Crew for building Apple Wallet and Google Wallet passes: servers to connect your assistant to your tenant."
+    "description": "Tools from The Wallet Crew to create, animate and distribute Apple Wallet and Google Wallet passes from your AI assistant."
   },
   "plugins": [
     {
       "name": "twc",
       "source": "./plugins/twc",
-      "category": "development",
+      "category": "productivity",
       "tags": [
         "apple-wallet",
         "google-wallet",
         "wallet-pass",
-        "passkit",
-        "pkpass",
-        "digital-wallet",
-        "loyalty-card",
+        "loyalty-program",
         "gift-card",
-        "event-ticket",
         "coupon",
         "membership-card",
-        "mcp"
+        "event-ticket",
+        "push-notifications",
+        "marketing-automation",
+        "customer-engagement",
+        "retail"
       ],
-      "description": "Work on your Apple Wallet and Google Wallet passes by talking to your AI assistant. It connects to your own tenant on The Wallet Crew platform to read its configuration and the history of every change, review pass templates, themes and benefit templates, look at issued passes and preview them as both wallets draw them, follow automations and what each run did, check users, roles and API keys, investigate file imports, and query telemetry to see what happened and when. Built for loyalty cards, gift cards, event tickets, coupons and membership cards. Every change is previewed and needs your confirmation, and only runs when your tenant allows it. A second server searches the public documentation of The Wallet Crew. Requires a Wallet Crew account with access to the tenant."
+      "description": "Create, animate and distribute Apple Wallet and Google Wallet passes from your AI assistant: pass templates, live updates, notifications, automations and campaigns on The Wallet Crew."
     }
   ]
 }

@@ -1,34 +1,32 @@
 {
   "name": "twc",
   "displayName": "The Wallet Crew: Apple & Google Wallet passes",
-  "version": "1.0.12",
-  "description": "Work on your Apple Wallet and Google Wallet passes by talking to your AI assistant. It connects to your own tenant on The Wallet Crew platform to read its configuration and the history of every change, review pass templates, themes and benefit templates, look at issued passes and preview them as both wallets draw them, follow automations and what each run did, check users, roles and API keys, investigate file imports, and query telemetry to see what happened and when. Built for loyalty cards, gift cards, event tickets, coupons and membership cards. Every change is previewed and needs your confirmation, and only runs when your tenant allows it. A second server searches the public documentation of The Wallet Crew. Requires a Wallet Crew account with access to the tenant.",
+  "version": "1.0.13",
+  "description": "Create, animate and distribute Apple Wallet and Google Wallet passes by talking to your AI assistant. Connected to your tenant on The Wallet Crew, it builds loyalty cards, gift cards, coupons, membership cards and event passes, keeps them alive on your customers' phones, and gets them into their wallets.\n\nCreate\n• Design pass templates and themes: colours, texts and images for both wallets\n• Define offers and rewards as benefit templates, with their codes and validity\n• Issue a pass and preview it as Apple Wallet and Google Wallet draw it\n\nAnimate\n• Update a pass live on every phone that holds it, with a notification\n• Grant a reward, switch to a new design or change a pass's data\n• Automate it: welcome messages, birthday offers, reminders, scheduled drops, follow-ups when a benefit is redeemed\n\nDistribute\n• Run campaigns that give each recipient their own pass on first open, credited to the channel that sent it\n• Brand the pass pages where customers add their pass to their wallet\n\nMeasure and fix\n• Query activity, follow automation runs and file imports, see what changed in the configuration and when\n\nFor brands, retailers and agencies running wallet programs on The Wallet Crew. A Wallet Crew account with access to your tenant is required; the documentation server is open to everyone.\n\nPrivacy and control: every change is previewed and runs only after you confirm it, on tenants that allow changes from the assistant. API key values are never returned.",
   "author": {
     "name": "The Wallet Crew",
     "url": "https://support.thewalletcrew.io"
   },
   "homepage": "https://www.thewalletcrew.io",
+  "privacyPolicyUrl": "https://www.thewalletcrew.io/en/legales/politique-de-confidentialite",
   "license": "MIT",
   "keywords": [
-    "thewalletcrew",
-    "the-wallet-crew",
-    "wallet",
-    "digital-wallet",
     "apple-wallet",
     "google-wallet",
+    "wallet-pass",
     "passkit",
     "pkpass",
-    "wallet-pass",
+    "loyalty-program",
     "loyalty-card",
     "gift-card",
-    "event-ticket",
-    "ticketing",
     "coupon",
     "membership-card",
-    "access-badge",
-    "cegid",
-    "secutix",
-    "pass-template",
-    "mcp"
+    "event-ticket",
+    "push-notifications",
+    "marketing-automation",
+    "customer-engagement",
+    "campaigns",
+    "retail",
+    "thewalletcrew"
   ]
 }
