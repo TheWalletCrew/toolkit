@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.23
+
+- A fourth skill: a check of what is failing on a tenant.
+
 ## 1.0.22
 
 - A third skill: a check of the file imports of a tenant.
