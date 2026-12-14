@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.26
+
+- The listing gives a link to the terms of service.
+- The display name has no ampersand or colon.
+
 ## 1.0.25
 
 - The descriptions of the skills are written so that every assistant that reads skills accepts them.
