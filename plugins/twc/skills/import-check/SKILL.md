@@ -1,6 +1,6 @@
 ---
 name: import-check
-description: Check the file imports of a Wallet Crew tenant: stuck or failed files, refused rows, unmatched rows, format changes and files that stopped arriving. Reports pass, warning or failed per check. Use for "why did the import fail", "check the imports", "are files still arriving".
+description: 'Check the file imports of a Wallet Crew tenant: stuck or failed files, refused rows, unmatched rows, format changes and files that stopped arriving. Reports pass, warning or failed per check. Use for "why did the import fail", "check the imports", "are files still arriving".'
 ---
 
 # import-check

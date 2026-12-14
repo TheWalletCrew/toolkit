@@ -1,6 +1,6 @@
 ---
 name: runtime-check
-description: Check that nothing is failing on a Wallet Crew tenant: recurring errors, failing routes, failed imports and obsolete-feature notices over the last days, and whether a recent configuration change explains them. Use for "what failed last week", "any errors on this tenant", "is it healthy".
+description: 'Check that nothing is failing on a Wallet Crew tenant: recurring errors, failing routes, failed imports and obsolete-feature notices over the last days, and whether a recent configuration change explains them. Use for "what failed last week", "any errors on this tenant", "is it healthy".'
 ---
 
 # runtime-check

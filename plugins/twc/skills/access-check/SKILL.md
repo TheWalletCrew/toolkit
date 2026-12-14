@@ -1,6 +1,6 @@
 ---
 name: access-check
-description: Check who has access to a Wallet Crew tenant and how it is secured: API keys, back-office users and roles. Reports pass, warning or failed per check. Use for "who has access", "check the API keys", "is this tenant secure".
+description: 'Check who has access to a Wallet Crew tenant and how it is secured: API keys, back-office users and roles. Reports pass, warning or failed per check. Use for "who has access", "check the API keys", "is this tenant secure".'
 ---
 
 # access-check

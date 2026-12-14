@@ -1,7 +1,9 @@
 # Changelog
 
-## 1.0.23
+## 1.0.25
 
+- The descriptions of the skills are written so that every assistant that reads skills accepts them.
+- The configuration test now reports each finding with a recommendation and flags what needs your review, and a fifth skill explains its failures and applies the fixes it offers after a preview and your confirmation.
 - A fourth skill: a check of what is failing on a tenant.
 
 ## 1.0.22
