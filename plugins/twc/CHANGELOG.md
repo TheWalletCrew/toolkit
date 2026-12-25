@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.27
+
+- The access check reports users who have not accepted their invitation.
+
 ## 1.0.26
 
 - The listing gives a link to the terms of service.

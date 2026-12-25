@@ -23,11 +23,11 @@ Checks the access and security setup of one Wallet Crew tenant and reports what 
 
 ## User checks
 
-- Back-office users: show every user with their role and last login, and ask the user to confirm the list and point out anyone who should not have access.
-- Invitations: warn for each user who has never logged in, and ask whether the invitation should be withdrawn.
+- Back-office users: show every user with their role (the invited role for a user who has not accepted) and last login, and ask the user to confirm the list and point out anyone who should not have access.
+- Invitations: list each user whose status is pending or expired. They hold no access yet; an expired invitation needs an administrator to invite them again. Ask whether the invitation should be withdrawn.
 - Stale access: warn for each user whose last login is more than a year ago, and ask whether access should stay.
 - Outsiders: warn for each user who belongs neither to the client nor to the platform, such as someone from an agency or using a private account, and ask to confirm.
-- Administrators: warn when more than five users have the administrator role, and for each user with no role.
+- Administrators: warn when more than five users have the administrator role, and for each active user with no role.
 - Blocked users: informational. List them as clutter to delete.
 
 ## Role checks
