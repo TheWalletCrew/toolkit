@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "thewalletcrew": {
+      "type": "http",
+      "url": "https://api.thewalletcrew.io/api/mcp"
+    },
+    "thewalletcrew-docs": {
+      "type": "http",
+      "url": "https://docs.thewalletcrew.io/~gitbook/mcp"
+    }
+  }
+}

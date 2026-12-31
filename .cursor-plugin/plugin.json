@@ -1,0 +1,35 @@
+{
+  "name": "thewalletcrew",
+  "displayName": "The Wallet Crew",
+  "version": "1.0.0",
+  "description": "Generate Apple Wallet and Google Wallet passes from your editor: loyalty cards, event tickets and gift cards. Design a pass, preview it in both wallets, issue it and update it on people's phones, or ask how to do the same from your own code with the API.",
+  "author": {
+    "name": "The Wallet Crew",
+    "email": "contact@thewalletcrew.com"
+  },
+  "publisher": "The Wallet Crew",
+  "homepage": "https://docs.thewalletcrew.io/connectors/model-context-protocol-mcp",
+  "repository": "https://github.com/TheWalletCrew/toolkit",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "apple-wallet",
+    "google-wallet",
+    "wallet-pass",
+    "pkpass",
+    "loyalty-card",
+    "event-ticket",
+    "gift-card",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "apple-wallet",
+    "google-wallet",
+    "loyalty",
+    "ticketing",
+    "mcp"
+  ],
+  "skills": "./plugins/twc/skills/",
+  "mcpServers": "./mcp.json"
+}

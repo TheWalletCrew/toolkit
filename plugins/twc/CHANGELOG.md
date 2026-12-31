@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.28
+
+- The display name is back to the published wording.
+
 ## 1.0.27
 
 - The access check reports users who have not accepted their invitation.
